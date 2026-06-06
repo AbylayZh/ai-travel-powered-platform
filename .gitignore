@@ -1,0 +1,14 @@
+# Node dependencies (Frontend)
+frontend/node_modules/
+frontend/build/
+frontend/.env
+
+# Python environments & cache (Backend)
+backend/__pycache__/
+backend/venv/
+backend/.env
+*.pyc
+
+# Local system files
+.DS_Store
+Thumbs.db
